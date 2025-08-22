@@ -1,0 +1,4 @@
+atividade 1: inteiro n,x
+	n = 7
+	x = 3
+	escreva ("resultado:", n + x )
