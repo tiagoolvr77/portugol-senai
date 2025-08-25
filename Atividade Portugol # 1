@@ -2,3 +2,37 @@ atividade 1: inteiro n,x
 	n = 7
 	x = 3
 	escreva ("resultado:", n + x )
+
+Atividade 2 :inteiro Y,X
+		Y = 
+8
+		X = 7
+		
+		escreva("resultado:",8 + 7,"\n")
+		escreva("resultado:",8 - 7,"\n")
+		escreva("resultado:",8 * 7,"\n")
+		escreva("resultado:",8 / 7,"\n")
+
+Atividade 3: 
+real distanciaTotal,combustivelGasto
+		distanciaTotal = 120.2
+		combustivelGasto = 40.0
+		
+		escreva("o consumo medio foi :", 120.2 / 40.0)
+
+Atividade 4:
+inteiro salario,vendas,comissao
+		salario = 2800
+		vendas = 15000
+		comissao = 15 % 100
+		
+		
+		
+		escreva("Tiago vende celular"
+,"\n")
+		escreva("seu salario fixo é 2800","\n")
+		escreva ("ele teve 15000 reais vendas no mes","\n")
+		escreva (" cada celular é 1000","\n")
+		escreva("sua comissao é : ", 15000 * 15 / 100,"\n")
+		escreva (" seu salario no final do mes é:", 15000 * 15 / 100 + 2800)
+
